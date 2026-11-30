@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "channel": "live",
- "generated_at": "2026-11-29T23:56:49.875551+00:00",
+ "generated_at": "2026-11-30T07:54:17.054706+00:00",
  "note": "The app's version-independent sidecar. NOT a dataset release: releases are immutable under v/<version>/ and are named by the manifest.json one directory up. Each entry's `read_at` is the day this project read the source, and `threshold_days` is the age past which the app stops treating that file's silences as statements and treats them as unknowns.",
  "files": [
   {
@@ -126,18 +126,17 @@
   },
   {
    "name": "beach_status_current.json",
-   "sha256": "203dbcb41466d10ad083d926a840fd25a6d47f11b2d0f0add740cf2be176d863",
+   "sha256": "68584ef2dd303ca94462392a4b08400010d5a239fa7639101878e5331c0b06bd",
    "bytes": 42531,
    "domain": "beach_status_current",
    "threshold_days": 1,
    "schema_version": 1,
    "dataset_version": null,
-   "read_at": "2026-11-29T22:29:55.403901+00:00",
+   "read_at": "2026-11-30T07:54:16.449555+00:00",
    "age_days": 0,
    "past_its_clock": false,
-   "state": "unchanged",
-   "published_at": "2026-11-29T22:31:03.361231+00:00",
-   "note": "the newest county read in the published copy was 1.4 hours ago; the payload's own clock is 6 hours and the refetch interval is 3"
+   "state": "published",
+   "published_at": "2026-11-30T07:54:16.941919+00:00"
   },
   {
    "name": "beach_water_quality_current.json",
