@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "channel": "live",
- "generated_at": "2026-12-01T05:23:05.708815+00:00",
+ "generated_at": "2026-12-01T10:41:36.250504+00:00",
  "note": "The app's version-independent sidecar. NOT a dataset release: releases are immutable under v/<version>/ and are named by the manifest.json one directory up. Each entry's `read_at` is the day this project read the source, and `threshold_days` is the age past which the app stops treating that file's silences as statements and treats them as unknowns.",
  "files": [
   {
@@ -13,10 +13,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.01",
    "read_at": "2026-11-30",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-01T05:23:05.577747+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-01T05:23:05.577747+00:00",
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "mop_nearshore_current.json",
@@ -27,11 +28,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-01T04:53:03.719977+00:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-01T04:53:05.463613+00:00",
-   "note": "CDIP's model was read 0.5 hours ago, inside the 6-hour re-read interval"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "operator_schedules.json",
@@ -42,10 +43,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.01",
    "read_at": "2026-10-15",
-   "age_days": 46,
+   "age_days": 47,
    "past_its_clock": true,
-   "state": "published",
-   "published_at": "2026-12-01T05:23:05.584959+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-01T05:23:05.584959+00:00",
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "waterfowl_results_current.json",
@@ -56,11 +58,11 @@
    "schema_version": 2,
    "dataset_version": "2026.11.28",
    "read_at": "2026-11-28",
-   "age_days": 2,
+   "age_days": 3,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-11-28T22:37:56.448771+00:00",
-   "note": "the published copy was read 2 days ago; its clock is 10 days and the refetch interval is 7"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "trip_pack.json",
@@ -71,11 +73,11 @@
    "schema_version": 1,
    "dataset_version": "2026.11.15",
    "read_at": "2026-11-15",
-   "age_days": 15,
+   "age_days": 16,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-11-15T20:31:48.006564+00:00",
-   "note": "the published copy was read 15 days ago; its clock is 365 days and the refetch interval is 30"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "operators.json",
@@ -86,26 +88,25 @@
    "schema_version": 1,
    "dataset_version": "2026.10.29",
    "read_at": "2026-10-29",
-   "age_days": 32,
+   "age_days": 33,
    "past_its_clock": true,
-   "state": "held",
+   "state": "unchanged",
    "published_at": "2026-10-29T23:13:03.949454+00:00",
-   "note": "the operator directory was re-read on 2026-11-30, but the owner-verified directory (verified 2026-09-15) no longer matches what the pages say, so nothing was published and the file already at live/ keeps its own read date. (1) Stagnaro Sport Fishing (stagnaros): its page stagnaros.html was not captured on this read and was refused: SSLError: HTTPSConnectionPool(host='www.stagnaros.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)'))). A new edition (`pipeline draft-operators` for the new year) or a re-verification by the owner is needed."
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "notices_current.json",
-   "sha256": "2b12b4b8989d7e457c17976d49c5380703295cea47502e32d89310d99dbdc0d0",
-   "bytes": 33085,
+   "sha256": "a89c82bfc16200e95ccf2d38db916b913ff2796057d211566f50a79f000b9fce",
+   "bytes": 33267,
    "domain": "notices_current",
    "threshold_days": 2,
    "schema_version": 2,
    "dataset_version": "2026.12.01",
-   "read_at": "2026-11-30",
+   "read_at": "2026-12-01",
    "age_days": 0,
    "past_its_clock": false,
-   "state": "unchanged",
-   "published_at": "2026-12-01T04:51:29.677520+00:00",
-   "note": "the published copy was read 0 days ago; its clock is 2 days and the refetch interval is 1"
+   "state": "published",
+   "published_at": "2026-12-01T10:41:36.120663+00:00"
   },
   {
    "name": "in_season_status_current.json",
@@ -116,11 +117,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.01",
    "read_at": "2026-11-30",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-01T04:51:24.423244+00:00",
-   "note": "the published statuses were evaluated 0 days ago from this curated table; its clock is two days and it is re-evaluated at 1"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "beach_status_current.json",
@@ -131,10 +132,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-01T05:21:56.722671+00:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-01T05:23:05.585832+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-01T05:23:05.585832+00:00",
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "beach_water_quality_current.json",
@@ -145,10 +147,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-01T05:21:56.722671+00:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-01T05:23:05.586751+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-01T05:23:05.586751+00:00",
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "verification_current.json",
@@ -159,11 +162,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.01",
    "read_at": "2026-11-30",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-01T04:50:08.462625+00:00",
-   "note": "the published receipt was read 0 days ago; its clock is 2 days and the re-read interval is 1"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "water_clarity_current.json",
@@ -174,11 +177,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-01T05:16:26.435511+00:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-01T05:16:31.522038+00:00",
-   "note": "NOAA's grid was read 0.1 hours ago, inside the 20-hour re-read interval, and both products publish one composite a day"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "kelp_canopy_current.json",
@@ -189,11 +192,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-09-25T02:52:28.416997+00:00",
-   "age_days": 67,
+   "age_days": 68,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-09-25T03:47:53.439052+00:00",
-   "note": "CDFW's listing still names 2016 as the newest statewide survey, and the published layer was read 67 days ago, inside the 365-day re-read interval"
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "deer_tags_current.json",
@@ -204,10 +207,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-11-30T21:21:56-08:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-01T05:23:05.708792+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-01T05:23:05.708792+00:00",
+   "note": "this run published only the 'notices' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   }
  ]
 }
