@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "channel": "live",
- "generated_at": "2026-12-14T05:41:47.366662+00:00",
+ "generated_at": "2026-12-14T05:48:05.558091+00:00",
  "note": "The app's version-independent sidecar. NOT a dataset release: releases are immutable under v/<version>/ and are named by the manifest.json one directory up. Each entry's `read_at` is the day this project read the source, and `threshold_days` is the age past which the app stops treating that file's silences as statements and treats them as unknowns.",
  "files": [
   {
@@ -15,9 +15,9 @@
    "read_at": "2026-12-02",
    "age_days": 11,
    "past_its_clock": true,
-   "state": "unchanged",
+   "state": "held",
    "published_at": "2026-12-02T13:09:58.522368+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "CDFW's Fish Planting Schedule could not be read this run, so nothing was published. The file already at live/ keeps its own read date. ValueError: PlantTimeFrame label carries no date range: 'All Plants (12/13/21 - 12/27/26)'"
   },
   {
    "name": "mop_nearshore_current.json",
@@ -30,23 +30,23 @@
    "read_at": "2026-12-14T05:18:42.768690+00:00",
    "age_days": 0,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-14T05:18:44.219585+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-14T05:18:44.219585+00:00",
+   "note": "CDIP's model was read 0.5 hours ago, inside the 6-hour re-read interval"
   },
   {
    "name": "operator_schedules.json",
-   "sha256": "bccd94162b9cfdc1ed6dce86427ed65d9089a8c9038c783718d4061194b99060",
-   "bytes": 69208,
+   "sha256": "ea50e540d7e37b8fbaa01d93cd5749e9dd99d9c523a25716d28c1b158dc2cf83",
+   "bytes": 69444,
    "domain": "operator_schedules",
    "threshold_days": 7,
    "schema_version": 1,
-   "dataset_version": "2026.12.12",
+   "dataset_version": "2026.12.14",
    "read_at": "2026-10-15",
    "age_days": 59,
    "past_its_clock": true,
-   "state": "unchanged",
-   "published_at": "2026-12-12T08:13:18.359282+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "state": "published",
+   "published_at": "2026-12-14T05:48:05.462272+00:00"
   },
   {
    "name": "waterfowl_results_current.json",
@@ -61,7 +61,7 @@
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-12T08:13:18.359333+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "the published copy was read 1 days ago; its clock is 10 days and the refetch interval is 7"
   },
   {
    "name": "trip_pack.json",
@@ -76,7 +76,7 @@
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-11-15T20:31:48.006564+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "the published copy was read 28 days ago; its clock is 365 days and the refetch interval is 30"
   },
   {
    "name": "operators.json",
@@ -91,22 +91,21 @@
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-12T08:13:18.359784+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "the published copy was read 1 days ago; its clock is 30 days and the refetch interval is 25"
   },
   {
    "name": "notices_current.json",
-   "sha256": "34ae07ae05d12fa58c09fb9e00b1063eef849a12bddfddeedb8d6919a7e7a41b",
-   "bytes": 31895,
+   "sha256": "9edfd1874a180a4f297171855dd08f737ac309b05e32001b73061c4cf76d6fdd",
+   "bytes": 31150,
    "domain": "notices_current",
    "threshold_days": 2,
    "schema_version": 2,
-   "dataset_version": "2026.12.12",
-   "read_at": "2026-12-12",
-   "age_days": 1,
+   "dataset_version": "2026.12.14",
+   "read_at": "2026-12-13",
+   "age_days": 0,
    "past_its_clock": false,
-   "state": "unchanged",
-   "published_at": "2026-12-12T08:13:18.359890+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "state": "published",
+   "published_at": "2026-12-14T05:48:05.462762+00:00"
   },
   {
    "name": "in_season_status_current.json",
@@ -119,8 +118,9 @@
    "read_at": "2026-12-13",
    "age_days": 0,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-14T05:16:53.336345+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-14T05:16:53.336345+00:00",
+   "note": "the published statuses were evaluated 0 days ago from this curated table; its clock is two days and it is re-evaluated at 1"
   },
   {
    "name": "beach_status_current.json",
@@ -133,24 +133,23 @@
    "read_at": "2026-12-10T09:23:02.792695+00:00",
    "age_days": 3,
    "past_its_clock": true,
-   "state": "unchanged",
+   "state": "held",
    "published_at": "2026-12-10T09:23:03.237334+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "the county beach status did not survive its own gates, so nothing was published and the file already at live/ keeps every county's status and every county's read time. BeachStatusBuildRefusal: live/beach_status_current.json: ventura station 1100 is certified onto bw-145 BY NAME, and the county now calls it 'Rincon Beach - Footpath' against 'Rincon Beach'. The basis of this row no longer holds."
   },
   {
    "name": "beach_water_quality_current.json",
-   "sha256": "264078cf7307933c53d6e4444ea968e459dc5cda6650d157be8054a9dd9a8b31",
+   "sha256": "2e1fe09ae5f114462e86a839319083c0bd68bf7d74fd610a2fdb6fdd0bd56306",
    "bytes": 236901,
    "domain": "beach_water_quality_current",
    "threshold_days": 1,
    "schema_version": 1,
    "dataset_version": null,
-   "read_at": "2026-12-13T04:42:44.907929+00:00",
-   "age_days": 1,
+   "read_at": "2026-12-14T05:47:24.592244+00:00",
+   "age_days": 0,
    "past_its_clock": false,
-   "state": "unchanged",
-   "published_at": "2026-12-13T04:43:04.675844+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "state": "published",
+   "published_at": "2026-12-14T05:48:05.463804+00:00"
   },
   {
    "name": "verification_current.json",
@@ -165,7 +164,7 @@
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-14T05:15:45.188121+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "the published receipt was read 0 days ago; its clock is 2 days and the re-read interval is 1"
   },
   {
    "name": "water_clarity_current.json",
@@ -178,8 +177,9 @@
    "read_at": "2026-12-14T05:41:40.357630+00:00",
    "age_days": 0,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-14T05:41:45.608621+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-14T05:41:45.608621+00:00",
+   "note": "NOAA's grid was read 0.1 hours ago, inside the 20-hour re-read interval, and both products publish one composite a day"
   },
   {
    "name": "kelp_canopy_current.json",
@@ -194,7 +194,7 @@
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-09-25T03:47:53.439052+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "CDFW's listing still names 2016 as the newest statewide survey, and the published layer was read 80 days ago, inside the 365-day re-read interval"
   },
   {
    "name": "deer_tags_current.json",
@@ -207,9 +207,9 @@
    "read_at": "2026-12-01T18:37:51-08:00",
    "age_days": 12,
    "past_its_clock": true,
-   "state": "unchanged",
+   "state": "held",
    "published_at": "2026-12-02T02:37:52.522364+00:00",
-   "note": "this run published only the 'water_clarity' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
+   "note": "CDFW's Available Deer Tags List did not survive its own gates, so nothing was published and the list already at live/ stands. DeerTagListRefused: the 'As of \u2026' sentence reads 'As of December 2, 2026, at 9 AM, the following deer tag item is available for purchase:', not the sentence this parser knows ('As of <time>, the following deer tags are available for purchase:')"
   }
  ]
 }
