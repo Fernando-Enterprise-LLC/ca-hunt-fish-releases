@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "channel": "live",
- "generated_at": "2026-12-16T07:16:07.808108+00:00",
+ "generated_at": "2026-12-16T08:39:13.485732+00:00",
  "note": "The app's version-independent sidecar. NOT a dataset release: releases are immutable under v/<version>/ and are named by the manifest.json one directory up. Each entry's `read_at` is the day this project read the source, and `threshold_days` is the age past which the app stops treating that file's silences as statements and treats them as unknowns.",
  "files": [
   {
@@ -13,26 +13,25 @@
    "schema_version": 1,
    "dataset_version": "2026.12.02",
    "read_at": "2026-12-02",
-   "age_days": 13,
+   "age_days": 14,
    "past_its_clock": true,
-   "state": "held",
+   "state": "unchanged",
    "published_at": "2026-12-02T13:09:58.522368+00:00",
-   "note": "CDFW's Fish Planting Schedule could not be read this run, so nothing was published. The file already at live/ keeps its own read date. ValueError: PlantTimeFrame label carries no date range: 'All Plants (12/13/21 - 12/27/26)'"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "mop_nearshore_current.json",
-   "sha256": "f63f6353f24de7c627ee9de1ed236816e25cf84e6664bd77fed2206293772cc3",
-   "bytes": 527047,
+   "sha256": "6c7137e17a03d6d7ca697a2d34b8d075e321bf9302a9b332753e6b72b8205747",
+   "bytes": 520170,
    "domain": "mop_nearshore_current",
    "threshold_days": 2,
    "schema_version": 1,
    "dataset_version": null,
-   "read_at": "2026-12-16T07:08:39.726223+00:00",
+   "read_at": "2026-12-16T08:39:12.059992+00:00",
    "age_days": 0,
    "past_its_clock": false,
-   "state": "unchanged",
-   "published_at": "2026-12-16T07:08:41.764522+00:00",
-   "note": "CDIP's model was read 0.1 hours ago, inside the 6-hour re-read interval"
+   "state": "published",
+   "published_at": "2026-12-16T08:39:13.371852+00:00"
   },
   {
    "name": "operator_schedules.json",
@@ -43,10 +42,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.16",
    "read_at": "2026-10-15",
-   "age_days": 61,
+   "age_days": 62,
    "past_its_clock": true,
-   "state": "published",
-   "published_at": "2026-12-16T07:16:07.702499+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-16T07:16:07.702499+00:00",
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "waterfowl_results_current.json",
@@ -57,11 +57,11 @@
    "schema_version": 2,
    "dataset_version": "2026.12.12",
    "read_at": "2026-12-12",
-   "age_days": 3,
+   "age_days": 4,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-12T08:13:18.359333+00:00",
-   "note": "the published copy was read 3 days ago; its clock is 10 days and the refetch interval is 7"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "trip_pack.json",
@@ -72,10 +72,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.16",
    "read_at": "2026-12-15",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-16T07:16:07.702834+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-16T07:16:07.702834+00:00",
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "operators.json",
@@ -86,11 +87,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.12",
    "read_at": "2026-12-12",
-   "age_days": 3,
+   "age_days": 4,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-12T08:13:18.359784+00:00",
-   "note": "the published copy was read 3 days ago; its clock is 30 days and the refetch interval is 25"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "notices_current.json",
@@ -101,11 +102,11 @@
    "schema_version": 2,
    "dataset_version": "2026.12.16",
    "read_at": "2026-12-15",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-16T02:12:28.906190+00:00",
-   "note": "the published copy was read 0 days ago; its clock is 2 days and the refetch interval is 1"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "in_season_status_current.json",
@@ -116,11 +117,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.15",
    "read_at": "2026-12-15",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-15T11:36:55.787665+00:00",
-   "note": "the published statuses were evaluated 0 days ago from this curated table; its clock is two days and it is re-evaluated at 1"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "beach_status_current.json",
@@ -131,11 +132,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-10T09:23:02.792695+00:00",
-   "age_days": 5,
+   "age_days": 6,
    "past_its_clock": true,
-   "state": "held",
+   "state": "unchanged",
    "published_at": "2026-12-10T09:23:03.237334+00:00",
-   "note": "the county beach status did not survive its own gates, so nothing was published and the file already at live/ keeps every county's status and every county's read time. BeachStatusBuildRefusal: live/beach_status_current.json: ventura station 1100 is certified onto bw-145 BY NAME, and the county now calls it 'Rincon Beach - Footpath' against 'Rincon Beach'. The basis of this row no longer holds."
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "beach_water_quality_current.json",
@@ -146,10 +147,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-16T07:15:28.969056+00:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
-   "state": "published",
-   "published_at": "2026-12-16T07:16:07.704376+00:00"
+   "state": "unchanged",
+   "published_at": "2026-12-16T07:16:07.704376+00:00",
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "verification_current.json",
@@ -160,11 +162,11 @@
    "schema_version": 1,
    "dataset_version": "2026.12.16",
    "read_at": "2026-12-15",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-16T07:05:48.299820+00:00",
-   "note": "the published receipt was read 0 days ago; its clock is 2 days and the re-read interval is 1"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "water_clarity_current.json",
@@ -175,11 +177,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-16T07:07:22.231922+00:00",
-   "age_days": 0,
+   "age_days": 1,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-12-16T07:07:27.379921+00:00",
-   "note": "NOAA's grid was read 0.1 hours ago, inside the 20-hour re-read interval, and both products publish one composite a day"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "kelp_canopy_current.json",
@@ -190,11 +192,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-09-25T02:52:28.416997+00:00",
-   "age_days": 82,
+   "age_days": 83,
    "past_its_clock": false,
    "state": "unchanged",
    "published_at": "2026-09-25T03:47:53.439052+00:00",
-   "note": "CDFW's listing still names 2016 as the newest statewide survey, and the published layer was read 82 days ago, inside the 365-day re-read interval"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   },
   {
    "name": "deer_tags_current.json",
@@ -205,11 +207,11 @@
    "schema_version": 1,
    "dataset_version": null,
    "read_at": "2026-12-01T18:37:51-08:00",
-   "age_days": 14,
+   "age_days": 15,
    "past_its_clock": true,
-   "state": "held",
+   "state": "unchanged",
    "published_at": "2026-12-02T02:37:52.522364+00:00",
-   "note": "CDFW's Available Deer Tags List did not survive its own gates, so nothing was published and the list already at live/ stands. DeerTagListRefused: the 'As of \u2026' sentence reads 'As of December 2, 2026, at 9 AM, the following deer tag item is available for purchase:', not the sentence this parser knows ('As of <time>, the following deer tags are available for purchase:')"
+   "note": "this run published only the 'mop_nearshore' lane, so this source was not read and this file was not rebuilt; the bytes already at live/ and their publication date stand"
   }
  ]
 }
